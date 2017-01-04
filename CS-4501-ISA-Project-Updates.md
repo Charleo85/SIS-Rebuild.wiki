@@ -1,7 +1,4 @@
-CS4501 SIS-Rebuild: Course Related
-========
-
-This is the markdown file for all related materials of the course [CS 4501 (Internet Scale Application)](https://github.com/thomaspinckney3/cs4501/blob/master/README.md) at University of Virginia. A total of seven (7) projects are completed during the semester; all codes/images/instructions can be found in this file or this directory.
+####A total of 7 projects are completed the course [CS 4501](https://github.com/thomaspinckney3/cs4501/blob/master/README.md) Internet Scale Application at University of Virginia during 2016 Fall
 
 Project 7
 ---------
